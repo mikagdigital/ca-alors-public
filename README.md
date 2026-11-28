@@ -1,2 +1,3 @@
-# ca-alors-public
-Images publiques de Ça alors ! (logo pour Google Wallet). Aucune donnée privée.
+# Ça alors ! — images publiques
+
+Uniquement des images sans donnée privée (logo utilisé par les cartes Google Wallet).
